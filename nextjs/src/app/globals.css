@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* mau chu dao cua shop: dung duoc nhu bg-brand, text-brand, bg-sand, text-muted */
+@theme {
+  --color-brand: #3b2518;
+  --color-sand: #f6f2ee;
+  --color-muted: #7a6a5e;
+  --font-sans: Arial, Helvetica, sans-serif;
+}
+
+@layer base {
+  body {
+    color: #2b1d14;
+  }
+}
